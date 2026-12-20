@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <a href="https://chromaglow.github.io/GitTrim/"><b>Open GitTrim</b></a>
+  <a href="https://ezrashivelystjarna.github.io/GitTrim/"><b>Open GitTrim</b></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/chromaglow/GitTrim/actions/workflows/ci.yml"><img src="https://github.com/chromaglow/GitTrim/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/ezrashivelystjarna/GitTrim/actions/workflows/ci.yml"><img src="https://github.com/ezrashivelystjarna/GitTrim/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/dependencies-none-brightgreen.svg" alt="No dependencies">
 </p>
@@ -18,7 +18,7 @@
 
 ## Quick start
 
-1. [Open GitTrim](https://chromaglow.github.io/GitTrim/) in Chrome or Edge.
+1. [Open GitTrim](https://ezrashivelystjarna.github.io/GitTrim/) in Chrome or Edge.
 2. Drop in an audio or video file.
 3. Drag the amber handles around the part you want, then click **Export WAV**.
 
@@ -28,7 +28,7 @@
 Download or clone the repo and double-click `index.html`. It's one self-contained file, so it works without a network connection.
 
 ```bash
-git clone https://github.com/chromaglow/GitTrim.git
+git clone https://github.com/ezrashivelystjarna/GitTrim.git
 ```
 </details>
 
